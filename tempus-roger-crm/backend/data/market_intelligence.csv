@@ -1,0 +1,11 @@
+id,name,specialty,focus,institution,city,volume,biomarker_rate,payer_mix,medicaid_pct,level,zone
+ONC-001,Dr. Anita Sharma,Hematology/Oncology,Lymphoma & Leukemia,Northwestern Medicine Kovler Cancer Center,Chicago,510,92%,BCBS/Medicare/Medicaid,23,Key Opinion Leader,Chicago North
+ONC-002,Dr. Howard L. Kaufman,Medical Oncology,Melanoma & Immunotherapy,University of Chicago Medicine,Chicago,430,90%,BCBS/Medicare/UnitedHealth,19,Key Opinion Leader,Chicago South
+ONC-003,Dr. Patricia M. LoRusso,Medical Oncology,Early Phase Clinical Trials,University of Chicago Medicine,Chicago,390,95%,BCBS/Medicare/Aetna,19,Key Opinion Leader,Chicago South
+ONC-004,Dr. Ravi K. Patel,Hematology/Oncology,Multiple Myeloma & BMT,Northwestern Medicine Kovler Cancer Center,Chicago,360,91%,BCBS/Cigna/Medicare,20,Key Opinion Leader,Chicago North
+ONC-005,Dr. Susan E. Nolen,Medical Oncology,Breast Cancer,Northwestern Medicine Prentice,Chicago,480,88%,BCBS/Aetna/Medicare,19,Influencer,Chicago North
+ONC-006,Dr. James T. Byrne,Medical Oncology,GI Oncology,Rush University Medical Center,Chicago,340,78%,BCBS/Medicare/Medicaid,23,Influencer,Chicago West
+ONC-007,Dr. Oluwaseun F. Adeyemi,Medical Oncology,Lung & Thoracic,Loyola Medicine Maywood,Maywood,315,81%,BCBS/Medicare/Humana,20,Influencer,Western Suburbs
+ONC-008,Dr. Nathan R. Goldberg,Hematology/Oncology,Leukemia & MDS,UI Health Chicago,Chicago,375,86%,Medicaid/Medicare/BCBS,33,Influencer,Chicago West
+ONC-009,Dr. Josephine M. Park,Medical Oncology,Breast & GYN Oncology,NorthShore Kellogg Cancer Center,Evanston,310,80%,BCBS/Medicare/UnitedHealth,18,Evaluator,North Suburbs
+ONC-010,Dr. Gregory S. Finn,Medical Oncology,GU & Prostate Oncology,NorthShore Kellogg Cancer Center,Evanston,395,84%,BCBS/Aetna/Medicare,18,Key Opinion Leader,North Suburbs

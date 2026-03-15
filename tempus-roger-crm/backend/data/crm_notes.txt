@@ -1,0 +1,134 @@
+================================================================================
+CRM INTERACTION NOTES — TEMPUS ONCOLOGY SALES TEAM
+Region: Chicagoland (Chicago + Suburbs)
+Last Exported: March 11, 2026
+================================================================================
+
+--------------------------------------------------------------------------------
+PHYSICIAN: Dr. Ravi K. Patel | ONC-004
+Specialty: Hematology/Oncology — Multiple Myeloma & BMT
+Institution: Northwestern Medicine Kovler Cancer Center
+Priority: HIGH | Last Contact: March 5, 2026 | Contact Type: In-Person Meeting
+--------------------------------------------------------------------------------
+Barrier: Needs post-ASCT MRD validation data
+
+Notes:
+First in-person meeting following warm intro from Dr. Sharma. Dr. Patel is
+building a precision medicine protocol for newly diagnosed myeloma patients and
+is actively evaluating MRD-guided treatment cessation. He is detail-oriented and
+immediately asked about the sensitivity floor of our clonoSEQ assay versus flow
+cytometry. Said: "I won't adopt an MRD platform that hasn't been validated in
+the transplant setting." He is open to a pilot but wants to see published data
+from post-ASCT patients specifically.
+
+Open Actions:
+- Send DETERMINATION trial data and BMT-specific MRD validation study
+- Propose pilot structure for first 10 newly diagnosed myeloma patients
+- Follow up within 2 weeks
+
+================================================================================
+
+--------------------------------------------------------------------------------
+PHYSICIAN: Dr. James T. Byrne | ONC-006
+Specialty: Medical Oncology — GI Oncology
+Institution: Rush University Medical Center
+Priority: HIGH | Last Contact: February 28, 2026 | Contact Type: In-Person Detail Visit
+--------------------------------------------------------------------------------
+Barrier: Report complexity + Lynch reflex workflow integration
+
+Notes:
+Met with Dr. Byrne and his coordinator at Rush University. He is the primary
+test orderer for colorectal and pancreatic cases. He raised concerns about report
+complexity: "My surgeons tune out anything with more than one page of genomics.
+I need an executive summary front page." His colorectal volume has spiked 30%
+YoY due to increasing early-onset CRC cases. He is interested in germline reflex
+testing for Lynch syndrome but is unsure how to integrate it into his existing
+consent workflow. Turnaround on a KRAS G12C pancreatic case was 6 days — he
+confirmed satisfaction with TAT.
+
+Open Actions:
+- Share updated single-page executive summary report template
+- Coordinate with genetic counseling team on Lynch reflex consent workflow
+- Route actionable alteration header request to report design team
+
+================================================================================
+
+--------------------------------------------------------------------------------
+PHYSICIAN: Dr. Oluwaseun F. Adeyemi | ONC-007
+Specialty: Medical Oncology — Lung & Thoracic
+Institution: Loyola Medicine Maywood
+Priority: HIGH | Last Contact: March 2, 2026 | Contact Type: In-Person Clinic Visit
+--------------------------------------------------------------------------------
+Barrier: Medicaid reimbursement / CGP claim denials
+
+Notes:
+Met with Dr. Adeyemi during his Thursday morning clinic break. He is growing a
+community-academic hybrid lung cancer program with a focus on underserved
+patients on the West Side. He is enthusiastic about biomarker testing but noted
+that a significant portion of his patients are uninsured or on Medicaid, and
+some have had claims denied for comprehensive genomic profiling. He said: "The
+science is great. Getting my patients tested is the real battle." He publicly
+referenced our panel results during a Loyola tumor board — strong advocacy
+signal. KOL development and speaker bureau candidate.
+
+Open Actions:
+- Send patient assistance program brochure and payer coverage cheat sheet
+- Schedule billing/coding lunch-and-learn for his coordinator team
+- Evaluate for speaker bureau program
+
+================================================================================
+
+--------------------------------------------------------------------------------
+PHYSICIAN: Dr. Nathan R. Goldberg | ONC-008
+Specialty: Hematology/Oncology — Leukemia & MDS
+Institution: UI Health Chicago
+Priority: HIGH | Last Contact: March 6, 2026 | Contact Type: In-Person Visit
+--------------------------------------------------------------------------------
+Barrier: Institutional lab committee approval required
+
+Notes:
+Dr. Goldberg treats a largely underinsured, safety-net patient population at UI
+Health. He is intellectually engaged with NGS for AML/MDS but has real
+operational barriers. He noted that UI Health's pathology department controls
+specimen routing and he does not have unilateral authority to choose a testing
+vendor — it goes through a lab committee chaired by Dr. Helena Cruz. He was
+candid: "I can champion you internally but I can't sign off alone." He agreed to
+flag us for the next lab committee meeting in April. He requested a peer-reviewed
+study in a diverse or publicly insured patient cohort.
+
+Open Actions:
+- Contact Dr. Helena Cruz (Lab Director) directly
+- Prepare formal institutional proposal for April committee review
+- Send VIALE-A MRD subgroup data and Moffitt diversity study
+
+================================================================================
+
+--------------------------------------------------------------------------------
+PHYSICIAN: Dr. Josephine M. Park | ONC-009
+Specialty: Medical Oncology — Breast & GYN Oncology
+Institution: NorthShore Kellogg Cancer Center
+Priority: HIGH | Last Contact: March 8, 2026 | Contact Type: In-Person Visit
+--------------------------------------------------------------------------------
+Barrier: NorthShore billing / prior auth setup for new system onboarding
+
+Notes:
+First meeting with Dr. Park following her joining NorthShore 8 months ago from
+a private practice in the city. She is in the process of setting up her preferred
+testing protocols from scratch — a prime opportunity to become her default
+vendor. She had positive prior experience with our platform at her previous
+practice and said: "I already know your turnaround is solid. I just need to make
+sure the NorthShore billing team can handle the prior auth process." Main ask: a
+dedicated billing contact she can give to her front-office staff. Also asked
+about HER2 IHC/ISH concordance tools for breast cancer due to prior discordance
+issues.
+
+Open Actions:
+- Introduce Dr. Park to Provider Relations rep Dana Kim ASAP
+- Send HER2 concordance white paper and offer pathology consult
+- Initiate NorthShore onboarding paperwork before Q2 2026 deadline
+
+================================================================================
+END OF DOCUMENT
+Total Physicians: 5 active accounts
+Prepared by: CRM Data Team
+================================================================================
